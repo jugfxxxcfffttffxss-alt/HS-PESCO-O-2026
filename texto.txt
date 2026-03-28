@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HS PESCOÇO 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="menu-container">
+        <header>
+            <i class="fas fa-crosshairs icon-main"></i>
+            <h1>HS PESCOÇO 2026</h1>
+            <button class="close-btn" id="closeMenu">&times;</button>
+        </header>
+
+        <div class="menu-content">
+            <div class="section-title">
+                <i class="fas fa-bullseye"></i>
+                <div class="text-group">
+                    <h2>Recursos de Trappa</h2>
+                    <p>Ative as vantagens para o jogo.</p>
+                </div>
+            </div>
+
+            <div class="option">
+                <i class="fas fa-skull option-icon"></i>
+                <div class="text-group">
+                    <span class="option-name">HS PESCOÇO</span>
+                    <span class="option-desc">Mira automática na região do pescoço.</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="hsPescoco">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="option">
+                <i class="fas fa-satellite-dish option-icon"></i>
+                <div class="text-group">
+                    <span class="option-name">ANTENA</span>
+                    <span class="option-desc">Visualiza a posição dos inimigos.</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="antena">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <button class="btn-activate" id="activateBtn">
+                <i class="fas fa-power-off"></i>
+                <span>ATIVAR NO FREE FIRE</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

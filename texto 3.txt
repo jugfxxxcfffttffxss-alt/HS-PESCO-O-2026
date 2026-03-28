@@ -1,0 +1,25 @@
+document.addEventListener('DOMContentLoaded', () => {
+    const activateBtn = document.getElementById('activateBtn');
+    const closeMenu = document.getElementById('closeMenu');
+
+    // Função do botão de ativação
+    activateBtn.addEventListener('click', () => {
+        // Altera o texto para simular atividade
+        activateBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> <span>Aguarde...</span>';
+        
+        // Simula o tempo de injeção
+        setTimeout(() => {
+            activateBtn.innerHTML = '<i class="fas fa-check-circle"></i> <span>ATIVADO NO FREE FIRE</span>';
+            activateBtn.style.background = 'linear-gradient(135deg, #00c853, #009624)'; // Muda para verde
+            activateBtn.style.color = '#fff';
+            
+            // Exibe um feedback (alert, mas idealmente seria um toast)
+            alert("Sistema HS PESCOÇO 2026 Ativado com Sucesso!\nAguarde o carregamento do jogo.");
+        }, 3000); // 3 segundos de delay
+    });
+
+    // Função do botão de fechar (apenas esconde o menu)
+    closeMenu.addEventListener('click', () => {
+        document.querySelector('.menu-container').style.display = 'none';
+    });
+});
